@@ -1,5 +1,6 @@
 # Project2_GroupB
 Agentic AI project, Master in Data Analytics, FEP.
+
 Agent-based simulation of the VeloGrid vs. MetroMove duopoly on a ten-hub transit network in Porto, with 600 commuters, an equity guardrail and a VeloGrid agent designed to use an LLM.
 
 ## Contents
